@@ -36,7 +36,7 @@ For api ID and KEY, please get it from bolton challenge since it's a sensitive i
 * Try the List endpoint. Grab one of the returned keys.
 * Try the Show endpoint with the grabbed returned key as an input parameter. See the respective value.
 
-Now you can value you want based on the imported key from the ArquiveiApi receiver. The application is automatically handling the non-duplication data based on key as a unique information for NFe.
+Now you can get value you want based on the imported key from the ArquiveiApi receiver. The application is automatically handling the non-duplication data based on key as a unique information for NFe.
 
 Enjoy ;)
 
